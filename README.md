@@ -74,5 +74,5 @@ Not intended for production use without additional security and validation
 CORS settings should be carefully configured in real-world applications
 
 **👤 Author**
-Nisarga
+Nisarga Vishwamanjuswamy
 GitHub: [Nisarga15](https://github.com/Nisarga15)
