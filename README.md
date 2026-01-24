@@ -76,3 +76,4 @@ CORS settings should be carefully configured in real-world applications
 **👤 Author**
 Nisarga Vishwamanjuswamy
 GitHub: [Nisarga15](https://github.com/Nisarga15)
+Pace University
