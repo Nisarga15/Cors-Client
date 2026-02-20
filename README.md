@@ -73,7 +73,11 @@ This project is for educational and testing purposes
 Not intended for production use without additional security and validation
 CORS settings should be carefully configured in real-world applications
 
-**👤 Author**
+**Contact:**
+
+If you have any questions or feedback, feel free to contact me at:
 Nisarga Vishwamanjuswamy
-GitHub: [Nisarga15](https://github.com/Nisarga15)
-Pace University
+Master’s in Computer Science | Passionate about AI, Data Analytics, and Cloud Computing.
+Feel free to reach out if you need any assisance!!
+⭐ If you found this project useful, consider giving it a star!
+
